@@ -1,0 +1,191 @@
+{
+  "status": "ENTWURF – nicht freigegeben",
+  "client_id": "pulswerk",
+  "kw": 49,
+  "week": [
+    "2026-11-30",
+    "2026-12-06"
+  ],
+  "previous_week": [
+    "2026-11-23",
+    "2026-11-29"
+  ],
+  "as_of": "2026-12-06T08:00:00+01:00",
+  "thresholds": {
+    "cpl_increase_pct": 30.0,
+    "bookings_decrease_pct": 30.0,
+    "min_show_rate_pct": 60.0,
+    "min_past_appointments": 5,
+    "max_untracked_share_pct": 15.0,
+    "min_leads_best_ad": 5
+  },
+  "current": {
+    "koeln-ehrenfeld": {
+      "spend": 420.0,
+      "leads": 34,
+      "bookings": 20,
+      "cancelled": 2,
+      "showed": 10,
+      "no_show": 2,
+      "all_bookings": 22,
+      "untracked": 1,
+      "cpl": 12.352941176470589,
+      "cpb": 21.0,
+      "past_appointments": 12,
+      "show_rate": 83.33333333333334,
+      "untracked_share": 4.545454545454546
+    },
+    "koeln-deutz": {
+      "spend": 380.0,
+      "leads": 31,
+      "bookings": 19,
+      "cancelled": 1,
+      "showed": 9,
+      "no_show": 2,
+      "all_bookings": 20,
+      "untracked": 5,
+      "cpl": 12.258064516129032,
+      "cpb": 20.0,
+      "past_appointments": 11,
+      "show_rate": 81.81818181818183,
+      "untracked_share": 25.0
+    },
+    "bonn": {
+      "spend": 350.0,
+      "leads": 12,
+      "bookings": 5,
+      "cancelled": 1,
+      "showed": 2,
+      "no_show": 1,
+      "all_bookings": 6,
+      "untracked": 0,
+      "cpl": 29.166666666666668,
+      "cpb": 70.0,
+      "past_appointments": 3,
+      "show_rate": 66.66666666666666,
+      "untracked_share": 0.0
+    },
+    "_total": {
+      "spend": 1150.0,
+      "leads": 77,
+      "bookings": 44,
+      "cancelled": 4,
+      "showed": 21,
+      "no_show": 5,
+      "all_bookings": 48,
+      "untracked": 6,
+      "cpl": 14.935064935064934,
+      "cpb": 26.136363636363637,
+      "past_appointments": 26,
+      "show_rate": 80.76923076923077,
+      "untracked_share": 12.5
+    }
+  },
+  "previous": {
+    "koeln-ehrenfeld": {
+      "spend": 410.0,
+      "leads": 30,
+      "bookings": 17,
+      "cancelled": 2,
+      "showed": 14,
+      "no_show": 3,
+      "all_bookings": 19,
+      "untracked": 1,
+      "cpl": 13.666666666666666,
+      "cpb": 24.11764705882353,
+      "past_appointments": 17,
+      "show_rate": 82.35294117647058,
+      "untracked_share": 5.263157894736842
+    },
+    "koeln-deutz": {
+      "spend": 370.0,
+      "leads": 26,
+      "bookings": 16,
+      "cancelled": 1,
+      "showed": 12,
+      "no_show": 4,
+      "all_bookings": 17,
+      "untracked": 3,
+      "cpl": 14.23076923076923,
+      "cpb": 23.125,
+      "past_appointments": 16,
+      "show_rate": 75.0,
+      "untracked_share": 17.647058823529413
+    },
+    "bonn": {
+      "spend": 340.0,
+      "leads": 24,
+      "bookings": 14,
+      "cancelled": 1,
+      "showed": 11,
+      "no_show": 3,
+      "all_bookings": 15,
+      "untracked": 2,
+      "cpl": 14.166666666666666,
+      "cpb": 24.285714285714285,
+      "past_appointments": 14,
+      "show_rate": 78.57142857142857,
+      "untracked_share": 13.333333333333334
+    },
+    "_total": {
+      "spend": 1120.0,
+      "leads": 80,
+      "bookings": 47,
+      "cancelled": 4,
+      "showed": 37,
+      "no_show": 10,
+      "all_bookings": 51,
+      "untracked": 6,
+      "cpl": 14.0,
+      "cpb": 23.829787234042552,
+      "past_appointments": 47,
+      "show_rate": 78.72340425531915,
+      "untracked_share": 11.76470588235294
+    }
+  },
+  "deltas": {
+    "koeln-ehrenfeld": {
+      "spend": 2.4390243902439024,
+      "leads": 13.333333333333334,
+      "cpl": -9.612625538020078,
+      "bookings": 17.647058823529413,
+      "cpb": -12.92682926829268,
+      "show_rate": 0.9803921568627629
+    },
+    "koeln-deutz": {
+      "spend": 2.7027027027027026,
+      "leads": 19.230769230769234,
+      "cpl": -13.862249346120311,
+      "bookings": 18.75,
+      "cpb": -13.513513513513514,
+      "show_rate": 6.818181818181827
+    },
+    "bonn": {
+      "spend": 2.941176470588235,
+      "leads": -50.0,
+      "cpl": 105.88235294117649,
+      "bookings": -64.28571428571429,
+      "cpb": 188.23529411764707,
+      "show_rate": -11.904761904761912
+    },
+    "_total": {
+      "spend": 2.6785714285714284,
+      "leads": -3.75,
+      "cpl": 6.6790352504638175,
+      "bookings": -6.382978723404255,
+      "cpb": 9.679383116883123,
+      "show_rate": 2.0458265139116207
+    }
+  },
+  "alerts": [
+    {
+      "type": "cpl",
+      "location": "bonn"
+    },
+    {
+      "type": "bookings",
+      "location": "bonn"
+    }
+  ],
+  "data_quality_flag": true
+}

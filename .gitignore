@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Claude Code: personal, machine-local settings (the shared .claude/settings.json IS committed)
+.claude/settings.local.json
+
+# Generated output: the sample results in output/pulswerk/ are committed on purpose
+# so reviewers can see them. The audit log grows with every local run, so it is not.
+output/audit_log.jsonl

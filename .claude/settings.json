@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(python scripts/approve.py:*)",
+      "Bash(python3 scripts/approve.py:*)",
+      "Bash(curl:*)",
+      "Bash(wget:*)",
+      "WebFetch"
+    ]
+  }
+}

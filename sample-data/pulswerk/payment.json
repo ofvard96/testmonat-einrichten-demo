@@ -1,0 +1,23 @@
+{
+  "id": "evt_demo_0001",
+  "type": "checkout.session.completed",
+  "created": "2026-11-14T09:14:00Z",
+  "data": {
+    "object": {
+      "id": "cs_demo_7Hk2",
+      "amount_total": 149000,
+      "currency": "eur",
+      "payment_status": "paid",
+      "customer_details": {
+        "name": "Lena Hoffmann",
+        "email": "lena.hoffmann@pulswerk-fitness.example"
+      },
+      "metadata": {
+        "client_id": "pulswerk",
+        "package": "testmonat",
+        "locations": "3",
+        "monthly_ad_budget_eur": "3000"
+      }
+    }
+  }
+}

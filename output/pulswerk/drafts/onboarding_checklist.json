@@ -1,0 +1,381 @@
+{
+  "status": "ENTWURF – nicht freigegeben",
+  "client_id": "pulswerk",
+  "company": "PulsWerk Fitness GmbH (fiktiv)",
+  "summary": {
+    "done": 6,
+    "total": 40,
+    "blockers": 1
+  },
+  "payment": {
+    "session_id": "cs_demo_7Hk2",
+    "amount_eur": 1490.0,
+    "currency": "eur",
+    "paid_date": "2026-11-14"
+  },
+  "schedule": {
+    "start": "2026-11-14",
+    "end": "2026-12-14",
+    "midpoint_review": "2026-11-29",
+    "report_weekday": "Montag"
+  },
+  "budget_split_eur": {
+    "koeln-ehrenfeld": 1000.0,
+    "koeln-deutz": 1000.0,
+    "bonn": 1000.0
+  },
+  "ads": [
+    {
+      "hook": "Erstes Training gratis",
+      "format": "Single Image",
+      "location": "koeln-ehrenfeld"
+    },
+    {
+      "hook": "Studio-Tour in 30 Sekunden",
+      "format": "Video (Reel)",
+      "location": "koeln-deutz"
+    },
+    {
+      "hook": "Mitglied erzählt (Testimonial)",
+      "format": "Video",
+      "location": "bonn"
+    },
+    {
+      "hook": "Kurse im Überblick",
+      "format": "Carousel",
+      "location": "koeln-ehrenfeld"
+    },
+    {
+      "hook": "Körperanalyse inklusive",
+      "format": "Single Image",
+      "location": "koeln-deutz"
+    },
+    {
+      "hook": "Echte Menschen statt Fitness-Klischee",
+      "format": "Video (Reel)",
+      "location": "bonn"
+    }
+  ],
+  "items": [
+    {
+      "section": "Vertrag & Datenschutz",
+      "task": "Zahlung eingegangen",
+      "owner": "Agent",
+      "status": "erledigt",
+      "note": "1.490,00 € am 14.11.2026 (cs_demo_7Hk2)",
+      "id": 1
+    },
+    {
+      "section": "Vertrag & Datenschutz",
+      "task": "AVV (Auftragsverarbeitungsvertrag) unterzeichnet",
+      "owner": "Kunde",
+      "status": "offen",
+      "note": "AVV an Lena Hoffmann (lena.hoffmann@pulswerk-fitness.example) senden und unterzeichnet zurückerhalten",
+      "id": 2
+    },
+    {
+      "section": "Vertrag & Datenschutz",
+      "task": "NDA unterzeichnet",
+      "owner": "Team",
+      "status": "offen",
+      "note": "Nur falls vom Kunden gewünscht",
+      "id": 3
+    },
+    {
+      "section": "Zugänge",
+      "task": "Partnerzugriff im Meta Business Manager",
+      "owner": "Kunde",
+      "status": "offen",
+      "note": "Agentur als Partner hinzufügen (Werbekonto + Pixel freigeben)",
+      "id": 4
+    },
+    {
+      "section": "Zugänge",
+      "task": "Meta-Werbekonto-ID liegt vor",
+      "owner": "Kunde",
+      "status": "erledigt",
+      "note": "act_000000001",
+      "id": 5
+    },
+    {
+      "section": "Zugänge",
+      "task": "Meta-Pixel-ID liegt vor",
+      "owner": "Kunde",
+      "status": "erledigt",
+      "note": "000000000000001",
+      "id": 6
+    },
+    {
+      "section": "Zugänge",
+      "task": "Google Ads (optional)",
+      "owner": "Kunde",
+      "status": "offen",
+      "note": "Optional – keine Kunden-ID angegeben, kein Blocker",
+      "id": 7
+    },
+    {
+      "section": "Zugänge",
+      "task": "Consent-Tool bekannt",
+      "owner": "Kunde",
+      "status": "erledigt",
+      "note": "Cookiebot",
+      "id": 8
+    },
+    {
+      "section": "Standort PulsWerk Köln-Ehrenfeld",
+      "task": "Kalender verbunden",
+      "owner": "Kunde",
+      "status": "erledigt",
+      "note": "cal_ehrenfeld_demo",
+      "id": 9
+    },
+    {
+      "section": "Standort PulsWerk Köln-Ehrenfeld",
+      "task": "Buchungsseite eingerichtet",
+      "owner": "Agent",
+      "status": "offen",
+      "note": "/probetraining/koeln-ehrenfeld",
+      "id": 10
+    },
+    {
+      "section": "Standort PulsWerk Köln-Ehrenfeld",
+      "task": "Angebotstext erstellt",
+      "owner": "Agent",
+      "status": "offen",
+      "note": "Entwurf: Kostenloses Probetraining (60 Min.): Körperanalyse, Trainingsplan, Studio-Tour – Musterstraße 12, 50823 Köln",
+      "id": 11
+    },
+    {
+      "section": "Standort PulsWerk Köln-Ehrenfeld",
+      "task": "Testbuchung durchgeführt",
+      "owner": "Team",
+      "status": "offen",
+      "note": "",
+      "id": 12
+    },
+    {
+      "section": "Standort PulsWerk Köln-Deutz",
+      "task": "Kalender verbunden",
+      "owner": "Kunde",
+      "status": "erledigt",
+      "note": "cal_deutz_demo",
+      "id": 13
+    },
+    {
+      "section": "Standort PulsWerk Köln-Deutz",
+      "task": "Buchungsseite eingerichtet",
+      "owner": "Agent",
+      "status": "offen",
+      "note": "/probetraining/koeln-deutz",
+      "id": 14
+    },
+    {
+      "section": "Standort PulsWerk Köln-Deutz",
+      "task": "Angebotstext erstellt",
+      "owner": "Agent",
+      "status": "offen",
+      "note": "Entwurf: Kostenloses Probetraining (60 Min.): Körperanalyse, Trainingsplan, Studio-Tour – Beispielweg 3, 50679 Köln",
+      "id": 15
+    },
+    {
+      "section": "Standort PulsWerk Köln-Deutz",
+      "task": "Testbuchung durchgeführt",
+      "owner": "Team",
+      "status": "offen",
+      "note": "",
+      "id": 16
+    },
+    {
+      "section": "Standort PulsWerk Bonn",
+      "task": "Kalender verbunden",
+      "owner": "Kunde",
+      "status": "BLOCKER",
+      "note": "Keine calendar_id im Intake – ohne Kalender keine Buchungen, Go-Live für diesen Standort nicht möglich",
+      "id": 17
+    },
+    {
+      "section": "Standort PulsWerk Bonn",
+      "task": "Buchungsseite eingerichtet",
+      "owner": "Agent",
+      "status": "offen",
+      "note": "/probetraining/bonn",
+      "id": 18
+    },
+    {
+      "section": "Standort PulsWerk Bonn",
+      "task": "Angebotstext erstellt",
+      "owner": "Agent",
+      "status": "offen",
+      "note": "Entwurf: Kostenloses Probetraining (60 Min.): Körperanalyse, Trainingsplan, Studio-Tour – Probeallee 7, 53111 Bonn",
+      "id": 19
+    },
+    {
+      "section": "Standort PulsWerk Bonn",
+      "task": "Testbuchung durchgeführt",
+      "owner": "Team",
+      "status": "offen",
+      "note": "Erst möglich, wenn der Kalender verbunden ist",
+      "id": 20
+    },
+    {
+      "section": "Tracking",
+      "task": "UTM-Schema festgelegt",
+      "owner": "Agent",
+      "status": "offen",
+      "note": "utm_source=facebook · utm_medium=paid_social · utm_campaign=TM | <standort> | Probetraining",
+      "id": 21
+    },
+    {
+      "section": "Tracking",
+      "task": "Meta-Events „Lead“ und „Schedule“ eingerichtet",
+      "owner": "Team",
+      "status": "offen",
+      "note": "Pixel 000000000000001",
+      "id": 22
+    },
+    {
+      "section": "Tracking",
+      "task": "Consent-Check",
+      "owner": "Team",
+      "status": "offen",
+      "note": "Pixel feuert erst nach Einwilligung (Cookiebot)",
+      "id": 23
+    },
+    {
+      "section": "Tracking",
+      "task": "Testkonversion PulsWerk Köln-Ehrenfeld",
+      "owner": "Team",
+      "status": "offen",
+      "note": "",
+      "id": 24
+    },
+    {
+      "section": "Tracking",
+      "task": "Testkonversion PulsWerk Köln-Deutz",
+      "owner": "Team",
+      "status": "offen",
+      "note": "",
+      "id": 25
+    },
+    {
+      "section": "Tracking",
+      "task": "Testkonversion PulsWerk Bonn",
+      "owner": "Team",
+      "status": "offen",
+      "note": "Erst möglich, wenn der Kalender verbunden ist",
+      "id": 26
+    },
+    {
+      "section": "Anzeigen",
+      "task": "Anzeige 1: „Erstes Training gratis“ · Single Image · PulsWerk Köln-Ehrenfeld",
+      "owner": "Team",
+      "status": "offen",
+      "note": "Entwurf – wartet auf Freigabe",
+      "id": 27
+    },
+    {
+      "section": "Anzeigen",
+      "task": "Anzeige 2: „Studio-Tour in 30 Sekunden“ · Video (Reel) · PulsWerk Köln-Deutz",
+      "owner": "Team",
+      "status": "offen",
+      "note": "Entwurf – wartet auf Freigabe",
+      "id": 28
+    },
+    {
+      "section": "Anzeigen",
+      "task": "Anzeige 3: „Mitglied erzählt (Testimonial)“ · Video · PulsWerk Bonn",
+      "owner": "Team",
+      "status": "offen",
+      "note": "Entwurf – wartet auf Freigabe",
+      "id": 29
+    },
+    {
+      "section": "Anzeigen",
+      "task": "Anzeige 4: „Kurse im Überblick“ · Carousel · PulsWerk Köln-Ehrenfeld",
+      "owner": "Team",
+      "status": "offen",
+      "note": "Entwurf – wartet auf Freigabe",
+      "id": 30
+    },
+    {
+      "section": "Anzeigen",
+      "task": "Anzeige 5: „Körperanalyse inklusive“ · Single Image · PulsWerk Köln-Deutz",
+      "owner": "Team",
+      "status": "offen",
+      "note": "Entwurf – wartet auf Freigabe",
+      "id": 31
+    },
+    {
+      "section": "Anzeigen",
+      "task": "Anzeige 6: „Echte Menschen statt Fitness-Klischee“ · Video (Reel) · PulsWerk Bonn",
+      "owner": "Team",
+      "status": "offen",
+      "note": "Entwurf – wartet auf Freigabe",
+      "id": 32
+    },
+    {
+      "section": "Go-Live-Checks",
+      "task": "Alle Blocker gelöst",
+      "owner": "Team",
+      "status": "offen",
+      "note": "Noch 1 Blocker offen (siehe oben)",
+      "id": 33
+    },
+    {
+      "section": "Go-Live-Checks",
+      "task": "Budget pro Standort aufgeteilt",
+      "owner": "Agent",
+      "status": "offen",
+      "note": "3.000,00 €/Monat: PulsWerk Köln-Ehrenfeld 1.000,00 €, PulsWerk Köln-Deutz 1.000,00 €, PulsWerk Bonn 1.000,00 €",
+      "id": 34
+    },
+    {
+      "section": "Go-Live-Checks",
+      "task": "Menschliche Freigabe für Go-Live",
+      "owner": "Team",
+      "status": "offen",
+      "note": "Erst nach Freigabe der Anzeigen und dieser Checkliste",
+      "id": 35
+    },
+    {
+      "section": "Testmonat-Zeitplan",
+      "task": "Startdatum",
+      "owner": "Team",
+      "status": "offen",
+      "note": "14.11.2026 (vorläufig = Zahlungsdatum)",
+      "id": 36
+    },
+    {
+      "section": "Testmonat-Zeitplan",
+      "task": "Enddatum",
+      "owner": "Team",
+      "status": "offen",
+      "note": "14.12.2026 (Start + 30 Tage)",
+      "id": 37
+    },
+    {
+      "section": "Testmonat-Zeitplan",
+      "task": "Wochenbericht",
+      "owner": "Agent",
+      "status": "offen",
+      "note": "Jeden Montag an lena.hoffmann@pulswerk-fitness.example",
+      "id": 38
+    },
+    {
+      "section": "Testmonat-Zeitplan",
+      "task": "Halbzeit-Review",
+      "owner": "Team",
+      "status": "offen",
+      "note": "29.11.2026",
+      "id": 39
+    },
+    {
+      "section": "Testmonat-Zeitplan",
+      "task": "Abschluss-Review",
+      "owner": "Team",
+      "status": "offen",
+      "note": "14.12.2026",
+      "id": 40
+    }
+  ]
+}

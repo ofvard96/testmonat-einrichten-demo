@@ -1,0 +1,133 @@
+{
+  "data": [
+    {
+      "date_start": "2026-11-23",
+      "date_stop": "2026-11-29",
+      "campaign_name": "TM | koeln-ehrenfeld | Probetraining",
+      "adset_name": "koeln-ehrenfeld | 25-45 | 8km",
+      "ad_name": "Hook: Erstes Training gratis",
+      "spend": "82.00",
+      "impressions": "9800",
+      "clicks": "186",
+      "actions": [
+        {
+          "action_type": "lead",
+          "value": "6"
+        }
+      ]
+    },
+    {
+      "date_start": "2026-11-23",
+      "date_stop": "2026-11-29",
+      "campaign_name": "TM | koeln-ehrenfeld | Probetraining",
+      "adset_name": "koeln-ehrenfeld | 25-45 | 8km",
+      "ad_name": "Video: Studio-Tour",
+      "spend": "90.20",
+      "impressions": "10780",
+      "clicks": "205",
+      "actions": [
+        {
+          "action_type": "lead",
+          "value": "7"
+        }
+      ]
+    },
+    {
+      "date_start": "2026-11-23",
+      "date_stop": "2026-11-29",
+      "campaign_name": "TM | koeln-ehrenfeld | Probetraining",
+      "adset_name": "koeln-ehrenfeld | 25-45 | 8km",
+      "ad_name": "Testimonial: Anna (fiktiv)",
+      "spend": "237.80",
+      "impressions": "28420",
+      "clicks": "539",
+      "actions": [
+        {
+          "action_type": "lead",
+          "value": "17"
+        }
+      ]
+    },
+    {
+      "date_start": "2026-11-23",
+      "date_stop": "2026-11-29",
+      "campaign_name": "TM | koeln-deutz | Probetraining",
+      "adset_name": "koeln-deutz | 25-45 | 8km",
+      "ad_name": "Hook: Erstes Training gratis",
+      "spend": "188.70",
+      "impressions": "22950",
+      "clicks": "439",
+      "actions": [
+        {
+          "action_type": "lead",
+          "value": "13"
+        }
+      ]
+    },
+    {
+      "date_start": "2026-11-23",
+      "date_stop": "2026-11-29",
+      "campaign_name": "TM | koeln-deutz | Probetraining",
+      "adset_name": "koeln-deutz | 25-45 | 8km",
+      "ad_name": "Video: Studio-Tour",
+      "spend": "122.10",
+      "impressions": "14850",
+      "clicks": "284",
+      "actions": [
+        {
+          "action_type": "lead",
+          "value": "9"
+        }
+      ]
+    },
+    {
+      "date_start": "2026-11-23",
+      "date_stop": "2026-11-29",
+      "campaign_name": "TM | koeln-deutz | Probetraining",
+      "adset_name": "koeln-deutz | 25-45 | 8km",
+      "ad_name": "Carousel: Kurse",
+      "spend": "59.20",
+      "impressions": "7200",
+      "clicks": "137",
+      "actions": [
+        {
+          "action_type": "lead",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "date_start": "2026-11-23",
+      "date_stop": "2026-11-29",
+      "campaign_name": "TM | bonn | Probetraining",
+      "adset_name": "bonn | 25-45 | 8km",
+      "ad_name": "Hook: Erstes Training gratis",
+      "spend": "23.80",
+      "impressions": "2870",
+      "clicks": "56",
+      "actions": [
+        {
+          "action_type": "lead",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "date_start": "2026-11-23",
+      "date_stop": "2026-11-29",
+      "campaign_name": "TM | bonn | Probetraining",
+      "adset_name": "bonn | 25-45 | 8km",
+      "ad_name": "Video: Studio-Tour",
+      "spend": "316.20",
+      "impressions": "38130",
+      "clicks": "744",
+      "actions": [
+        {
+          "action_type": "lead",
+          "value": "22"
+        }
+      ]
+    }
+  ],
+  "account_currency": "EUR"
+}

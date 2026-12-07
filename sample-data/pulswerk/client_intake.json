@@ -1,0 +1,64 @@
+{
+  "client_id": "pulswerk",
+  "company": "PulsWerk Fitness GmbH (fiktiv)",
+  "industry": "gym",
+  "contact": {
+    "name": "Lena Hoffmann",
+    "salutation": "Frau",
+    "last_name": "Hoffmann",
+    "role": "Geschäftsführerin",
+    "email": "lena.hoffmann@pulswerk-fitness.example",
+    "language": "de"
+  },
+  "brand": {
+    "tone": "motivierend, nahbar, kein Fitness-Klischee",
+    "colors": [
+      "#111111",
+      "#E4572E"
+    ],
+    "logo_url": null
+  },
+  "offer": {
+    "name": "Kostenloses Probetraining",
+    "duration_min": 60,
+    "includes": "Körperanalyse, Trainingsplan, Studio-Tour"
+  },
+  "tracking": {
+    "meta_pixel_id": "000000000000001",
+    "meta_ad_account_id": "act_000000001",
+    "google_ads_customer_id": null,
+    "consent_tool": "Cookiebot"
+  },
+  "report": {
+    "weekday": "Montag",
+    "recipients": [
+      "lena.hoffmann@pulswerk-fitness.example"
+    ]
+  },
+  "locations": [
+    {
+      "id": "koeln-ehrenfeld",
+      "name": "PulsWerk Köln-Ehrenfeld",
+      "city": "Köln",
+      "address": "Musterstraße 12, 50823 Köln",
+      "calendar_id": "cal_ehrenfeld_demo",
+      "slots_per_week": 30
+    },
+    {
+      "id": "koeln-deutz",
+      "name": "PulsWerk Köln-Deutz",
+      "city": "Köln",
+      "address": "Beispielweg 3, 50679 Köln",
+      "calendar_id": "cal_deutz_demo",
+      "slots_per_week": 30
+    },
+    {
+      "id": "bonn",
+      "name": "PulsWerk Bonn",
+      "city": "Bonn",
+      "address": "Probeallee 7, 53111 Bonn",
+      "calendar_id": null,
+      "slots_per_week": 20
+    }
+  ]
+}
